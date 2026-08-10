@@ -50,7 +50,7 @@ We get a couple results and upon checking them out, we do see an interesting one
 
 Going to that site, we get a directory listing
 
-![directory listing](/Images/HTB10Bashed/pic5.png)
+![directory listing](/Images/HTB10Bashed/pic5.png) 
 
 Interesting, looks like he's got the tool right here on his site.  Click on it and we're presented with a browser bash.
 
