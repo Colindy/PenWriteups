@@ -49,7 +49,7 @@ Nmap done: 1 IP address (1 host up) scanned in 139.93 seconds
 
 So 2 of the 3 are remote desktop ports.  What's this 8500, fmtp though.  Just curious.  Let's try a web browser and see what comes back there.
 
-![Browser Pic](/Images/HTB6Arctic/pic1.png)
+![Browser Pic](/Images/HTB6Arctic/pic1.png) 
 
 Interesting.  So, do some searching on cfide and cfdocs and turns out that this appears to be a Cold Fusion server.  Wonder if there are any exploits.  After some googleing, it appears there is.  I found a python script at https://www.exploit-db.com/exploits/50057, plugged in my info where I needed to, ran it and wouldn't ya know it.  Worked like a charm.
 
